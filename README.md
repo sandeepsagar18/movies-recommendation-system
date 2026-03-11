@@ -1,2 +1,2 @@
-# movies-recommendation-system
-movies recommendation system using ai and ml 
+# movie-recommender-system-tmdb-dataset
+A content based movie recommender system using cosine similarity
